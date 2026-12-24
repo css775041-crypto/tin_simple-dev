@@ -83,47 +83,47 @@ closeLetter.addEventListener("click", () => {
 
 const photos = [
     {
-        src: "images/photo1.jpg",
+        src: "photo1.jpg",
         caption: "The beginning of our beautiful story 💜"
     },
     {
-        src: "images/photo2.jpg",
+        src: "photo2.jpg",
         caption: "One of my favorite moments with you ✨"
     },
     {
-        src: "images/photo3.jpg",
+        src: "photo3.jpg",
         caption: "Forever in our memories 🌙"
     },
     {
-        src: "images/photo4.jpg",
+        src: "photo4.jpg",
         caption: "Every little moment means everything 🥹"
     },
     {
-        src: "images/photo5.jpg",
+        src: "photo5.jpg",
         caption: "A memory I will always treasure 💗"
     },
     {
-        src: "images/photo6.jpg",
+        src: "photo6.jpg",
         caption: "My favorite kind of happiness ☁️"
     },
     {
-        src: "images/photo7.jpg",
+        src: "photo7.jpg",
         caption: "Another beautiful chapter of us 📖"
     },
     {
-        src: "images/photo8.jpg",
+        src: "photo8.jpg",
         caption: "Making memories, one picture at a time 📸"
     },
     {
-        src: "images/photo9.jpg",
+        src: "photo9.jpg",
         caption: "Little moments, endless memories ⭐"
     },
     {
-        src: "images/photo10.jpg",
+        src: "photo10.jpg",
         caption: "Here's to more beautiful memories together 🦋"
     },
     {
-        src: "images/photo11.jpg",
+        src: "photo11.jpg",
         caption: "And my favorite story is still ours 💜"
     }
 ];
